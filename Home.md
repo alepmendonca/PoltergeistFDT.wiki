@@ -9,7 +9,10 @@ Para instalar o programa, escolha (de preferência) a última versão lançada.
 # Requisitos de Instalação
 É necessário ter o Java instalado na sua máquina, para fazer a instalação.
 O PoltergeistFDT precisa de 3 softwares para funcionar plenamente:
-* **PostgreSQL**, onde serão guardados os dados das auditorias. Você pode baixar a versão mais nova em `https://www.postgresql.org/download/windows/`. Se estiver em um equipamento da Sefaz, a recomendação é instalar o Postgres disponível na Central de Software (programa instalado em todos os computadores Sefaz), chamada **AUD-PostgreSQL**. Devem ser feitas 3 instalações, conforme a sequência sugerida na Central de Software.
+* **PostgreSQL versão 12 ou superior**, onde serão guardados os dados das auditorias. Você pode baixar a versão mais nova em `https://www.postgresql.org/download/windows/`. Se estiver em um equipamento da Sefaz, a recomendação é instalar o Postgres disponível na Central de Software (programa instalado em todos os computadores Sefaz), chamada **AUD-PostgreSQL**. Devem ser feitas 3 instalações, conforme a sequência sugerida na Central de Software.
 * **AIIM 2003**
+
+# Recomendações de Instalação
+* **Software para administração e consultas ao banco de dados PostgreSQL**. O PoltergeistFDT serve para facilitar a criação de AIIMs, mas a análise dos problemas em auditorias deve ser feito por você, com base nas informações coletadas do contribuinte presentes no banco de dados. Eu pessoalmente uso o **DBeaver**, que pode ser instalado diretamente da Microsoft Store ou baixando o zip no site `https://dbeaver.io/download/`.
 * **EFD PVA ICMS-IPI**, software do Serpro que processa os arquivos SPED EFD e os transforma em tabelas a serem importadas na base de dados PostgreSQL. O PoltergeistFDT até pode ser usado em conjunto com uma instalação existente no seu computador, mas a recomendação é que, durante a instalação do PoltergeistFDT, você decida que o programa instale uma versão para uso próprio. Isso evita que o "hacking" feito pelo PoltergeistFDT não estrague alguma importação de EFD feita manualmente por você.
 
