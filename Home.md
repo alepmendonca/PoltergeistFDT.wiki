@@ -1,7 +1,7 @@
 Aqui serão colocadas algumas instruções de uso do sistema.
 
 # Instalação
-Para instalar o programa, escolha (de preferência) a última versão lançada.
+Para instalar o programa, escolha (de preferência) a última versão lançada, na página `https://github.com/alepmendonca/PoltergeistFDT/releases/`.
 * Se você nunca instalou o programa, baixe o arquivo com nome PoltergeistFDT<versão>.zip e descompacte-o na pasta de sua preferência.
 * Se você já instalou o programa e surgiu uma versão de correção (p.ex. você tem instalada a 0.2.1 e apareceu a 0.2.2), pode apenas baixar o arquivo PoltergeistFDT.exe, substituindo o arquivo existente na pasta de instalação.
 * Se você já instalou o programa e surgiu uma versão de atualização (p.ex. você tem instalada a 0.2.2 e apareceu a 0.3), você deve baixar o arquivo com nome PoltergeistFDT<versão>.zip e descompactá-lo na pasta de instalação, substituindo todos os arquivos de mesmo nome.
