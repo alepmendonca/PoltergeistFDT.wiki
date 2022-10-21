@@ -16,3 +16,5 @@ O PoltergeistFDT precisa de 3 softwares para funcionar plenamente:
 * **Software para administração e consultas ao banco de dados PostgreSQL**. O PoltergeistFDT serve para facilitar a criação de AIIMs, mas a análise dos problemas em auditorias deve ser feito por você, com base nas informações coletadas do contribuinte presentes no banco de dados. Eu pessoalmente uso o **DBeaver**, que pode ser instalado diretamente da Microsoft Store ou baixando o zip no site `https://dbeaver.io/download/`.
 * **EFD PVA ICMS-IPI**, software do Serpro que processa os arquivos SPED EFD e os transforma em tabelas a serem importadas na base de dados PostgreSQL. O PoltergeistFDT até pode ser usado em conjunto com uma instalação existente no seu computador, mas a recomendação é que, durante a instalação do PoltergeistFDT, você decida que o programa instale uma versão para uso próprio. Isso evita que o "hacking" feito pelo PoltergeistFDT não estrague alguma importação de EFD feita manualmente por você.
 
+# Execução
+Para iniciar o programa, execute o arquivo PoltergeistFDT.exe dentro da pasta de instalação (é o que tem o ícone de um fantasma).
