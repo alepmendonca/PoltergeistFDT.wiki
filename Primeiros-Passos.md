@@ -18,3 +18,7 @@ O PoltergeistFDT precisa de 3 softwares para funcionar plenamente:
 
 # Execução
 Para iniciar o programa, execute o arquivo PoltergeistFDT.exe dentro da pasta de instalação (é o que tem o ícone de um fantasma).
+
+# Como saber se há novas versões?
+Abra o menu **Ajuda -> Sobre**. Ali aparecerá o nome da versão instalada e as novidades da última versão disponível.
+Se houver uma nova versão, haverá um botão específico para baixar a nova versão, encaminhando para a página de download.
